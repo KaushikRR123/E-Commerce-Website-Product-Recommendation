@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSmart | Smart Shopping</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body data-page="home">
+
+    <header class="navbar">
+        <a href="/" class="logo">Shop<span>Smart</span></a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#products">Products</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">SMART SHOPPING STARTS HERE</p>
+            <h1>Discover Your Next Favourite Product</h1>
+            <p>Find products that match your needs with intelligent recommendations.</p>
+            <a href="#products" class="primary-btn">Explore Products</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900"
+                alt="Laptop"
+            >
+        </div>
+    </section>
+
+    <main class="container" id="products">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">OUR COLLECTION</p>
+                <h2>Explore Products</h2>
+                <p>Choose your favourite products.</p>
+            </div>
+        </div>
+
+        <div class="filter-bar">
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search products..."
+            >
+
+            <select id="category-filter">
+                <option value="">All Categories</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Mobile">Mobile</option>
+                <option value="Headphones">Headphones</option>
+                <option value="Shoes">Shoes</option>
+                <option value="Watch">Watch</option>
+            </select>
+        </div>
+
+        <p id="product-count" class="product-count"></p>
+
+        <div id="product-list" class="product-grid">
+            <p>Loading products...</p>
+        </div>
+
+    </main>
+
+    <footer>
+        <h2>ShopSmart</h2>
+        <p>Smart recommendations for smarter shopping.</p>
+        <p>© 2026 ShopSmart. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
