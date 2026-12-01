@@ -1,66 +1,163 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Product Details | ShopSmart</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 </head>
 
 <body data-page="product" data-product-id="{{ product_id }}">
 
+    <!-- NAVBAR -->
     <header class="navbar">
-        <a href="/" class="logo">Shop<span>Smart</span></a>
 
-        <nav>
-            <a href="/">Home</a>
-            <a href="/#products">Products</a>
-        </nav>
+        <div class="nav-container">
 
-        <div class="cart">
-            🛒 Cart <span id="cart-count">0</span>
+            <a href="/" class="logo">
+                Shop<span>Smart</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="/">Home</a>
+                <a href="/#explore">Products</a>
+            </nav>
+
+            <div class="cart">
+                🛒 Cart
+                <span id="cart-count">0</span>
+            </div>
+
         </div>
+
     </header>
 
-    <section class="product-banner">
-        <p>SHOPSMART COLLECTION</p>
-        <h1>Product Details</h1>
-        <p>Explore your selected product and similar products.</p>
-    </section>
 
-    <main class="container">
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb-container">
+        <a href="/">Home</a>
+        <span> / </span>
+        <span>Product Details</span>
+    </div>
 
-        <a href="/" class="back-link">← Back to Products</a>
 
-        <div id="product-details">
-            <p>Loading product details...</p>
-        </div>
+    <!-- PRODUCT DETAILS -->
+    <main class="product-page-container">
 
+        <section id="product-details">
+
+            <div class="product-detail-card">
+
+                <div class="detail-image">
+
+                    <img
+                        id="detail-product-image"
+                        src="https://placehold.co/600x450?text=Loading+Product"
+                        alt="Product Image"
+                    >
+
+                </div>
+
+                <div class="detail-info">
+
+                    <span id="detail-category" class="section-label">
+                        PRODUCT
+                    </span>
+
+                    <h1 id="detail-product-name">
+                        Loading product...
+                    </h1>
+
+                    <p id="detail-brand"></p>
+
+                    <p id="detail-description">
+                        Please wait while product details are loading.
+                    </p>
+
+                    <p id="detail-price" class="detail-price"></p>
+
+                    <button
+                        id="detail-add-cart"
+                        class="btn primary-btn add-cart"
+                        type="button"
+                    >
+                        Add to Cart
+                    </button>
+
+                    <a href="/" class="back-link">
+                        ← Continue Shopping
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECOMMENDATIONS -->
         <section class="recommendation-section">
 
             <div class="section-heading">
+
                 <div>
-                    <p class="eyebrow">PERSONALIZED FOR YOU</p>
-                    <h2>Top 5 Recommended Products</h2>
-                    <p>Products selected based on similarity.</p>
+                    <span class="section-label">
+                        YOU MAY ALSO LIKE
+                    </span>
+
+                    <h2>Recommended Products</h2>
+
+                    <p>
+                        Discover products similar to your selection.
+                    </p>
                 </div>
+
             </div>
 
+
             <div id="recommendation-list" class="product-grid">
-                <p>Loading recommendations...</p>
+
+                <p class="loading-message">
+                    Loading recommendations...
+                </p>
+
             </div>
 
         </section>
 
     </main>
 
-    <footer>
-        <h2>ShopSmart</h2>
-        <p>Smart recommendations for smarter shopping.</p>
-        <p>© 2026 ShopSmart. All rights reserved.</p>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h2>ShopSmart</h2>
+
+            <p>Smart recommendations. Better shopping.</p>
+
+            <p class="copyright">
+                © 2026 ShopSmart. All rights reserved.
+            </p>
+
+        </div>
+
     </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
 </html>
