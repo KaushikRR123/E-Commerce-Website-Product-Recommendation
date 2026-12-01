@@ -758,3 +758,51 @@ footer h2 {
     }
 
 }
+/* Explore Products section */
+.products-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 30px 40px;
+}
+
+/* Explore Products heading */
+.products-section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+/* Search and category filter */
+.search-filter {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    margin: 25px 0;
+}
+
+.search-filter input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px 20px;
+    font-size: 16px;
+}
+
+.search-filter select {
+    width: 220px;
+    padding: 16px;
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .products-section {
+        padding: 20px;
+    }
+
+    .search-filter {
+        flex-direction: column;
+    }
+
+    .search-filter select {
+        width: 100%;
+    }
+}
